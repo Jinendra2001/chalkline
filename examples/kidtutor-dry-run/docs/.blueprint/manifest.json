@@ -1,0 +1,1601 @@
+{
+ "docs": {
+  "00-context.md": {
+   "hash": "7c12a7cf19ab48daadf5097bd40ab80b85eee7ecefd8354335be49f357ebc0e7",
+   "nodes": [
+    {
+     "children": [
+      "00-context.md#project-context-living-document"
+     ],
+     "defines": [],
+     "hash": "7c12a7cf19ab48daadf5097bd40ab80b85eee7ecefd8354335be49f357ebc0e7",
+     "id": "00-context.md#_top",
+     "level": 0,
+     "own_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "own_tokens": 0,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 976
+    },
+    {
+     "children": [
+      "00-context.md#1-one-paragraph-summary",
+      "00-context.md#2-status-snapshot",
+      "00-context.md#3-clarity-table-0-unknown-1-vague-2-clear-unvalidated-3-clear-validated",
+      "00-context.md#4-decisions",
+      "00-context.md#5-assumptions-a",
+      "00-context.md#6-open-questions-q",
+      "00-context.md#6b-cross-check-items-x",
+      "00-context.md#7-risks-r-summary",
+      "00-context.md#8-glossary",
+      "00-context.md#9-confidence-legend",
+      "00-context.md#10-next-steps",
+      "00-context.md#11-session-log"
+     ],
+     "defines": [],
+     "hash": "0f8c65aa14e1916497062b9d3a78a8d6049c8a411402992be621ef6561b9f6dc",
+     "id": "00-context.md#project-context-living-document",
+     "level": 1,
+     "own_hash": "59da06cbb619aefd23c707b29e265bab29aaa9ef388f2a45f67bc30b39f79339",
+     "own_tokens": 209,
+     "parent": "00-context.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "Project Context (living document)",
+     "tokens": 976
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "b57e79ecc3e90c581f48791088145e5f7d0f36eb349f5966c647c65b8d136b68",
+     "id": "00-context.md#1-one-paragraph-summary",
+     "level": 2,
+     "own_hash": "21e2ed5d53d2c4482898a5eefbfcf1b3404b4ee559dc494d69fd1550282391b7",
+     "own_tokens": 24,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "1. One-paragraph summary",
+     "tokens": 24
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d58c1aa6610660d169182942ba4e0969f1c27e2440593cfeeedd107b62802bb4",
+     "id": "00-context.md#2-status-snapshot",
+     "level": 2,
+     "own_hash": "3209f8f9b3898cb8d483e3f1a2c7578eabaf903d284ad9bc33b1933e2767660a",
+     "own_tokens": 157,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "2. Status snapshot",
+     "tokens": 157
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "bc139af80490aaf0f6308d573bd9ea85cbfa9a366b66d7a730c6277477281dec",
+     "id": "00-context.md#3-clarity-table-0-unknown-1-vague-2-clear-unvalidated-3-clear-validated",
+     "level": 2,
+     "own_hash": "5bb8317adcb326d52ca5c2552f071481f55241f078fd4aaf34adea7aa50efe47",
+     "own_tokens": 71,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "3. Clarity table (0 unknown \u00b7 1 vague \u00b7 2 clear, unvalidated \u00b7 3 clear, validated)",
+     "tokens": 71
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "0acacb8ff417e1a7e46a67749fd393aaa72a44cfc1ae66621bddfadeb717a906",
+     "id": "00-context.md#4-decisions",
+     "level": 2,
+     "own_hash": "0995dc186cdbd05d239aae3ee1abb087cb4e61f2d199e7892da3eb353bfcb872",
+     "own_tokens": 72,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [
+      "D-001",
+      "D-002",
+      "D-003"
+     ],
+     "title": "4. Decisions",
+     "tokens": 72
+    },
+    {
+     "children": [],
+     "defines": [
+      "A-001",
+      "A-002",
+      "A-003",
+      "A-004"
+     ],
+     "hash": "731d14a80a0d433715d2adea7bdb8e333553d0b2535da18e81bc52c8e4262649",
+     "id": "00-context.md#5-assumptions-a",
+     "level": 2,
+     "own_hash": "d6782449a59d7c1d906a08d359e755c16845b1bac42943cbd617d5cf94ff634d",
+     "own_tokens": 166,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [
+      "E-009",
+      "V-001"
+     ],
+     "title": "5. Assumptions (A-)",
+     "tokens": 166
+    },
+    {
+     "children": [],
+     "defines": [
+      "Q-001"
+     ],
+     "hash": "e1d1f73b4478d369ffcb9476d55582127eeac822e6f232fd5a0ff95d9d890368",
+     "id": "00-context.md#6-open-questions-q",
+     "level": 2,
+     "own_hash": "30a672ef77ef4862fb5901d6b0c428ddfb5b76fda500faa5695136939f9e034f",
+     "own_tokens": 65,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [
+      "L-002"
+     ],
+     "title": "6. Open questions (Q-)",
+     "tokens": 65
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "b4c607b4767b9efcb12000846d5304abad39f39213fc093f07fd8bc752a42156",
+     "id": "00-context.md#6b-cross-check-items-x",
+     "level": 2,
+     "own_hash": "9633ee15db05ebc0446a01d9334626beaab635b7eae75b7dd5e0d68f7e74c1c8",
+     "own_tokens": 49,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "6b. Cross-check items (X-)",
+     "tokens": 49
+    },
+    {
+     "children": [],
+     "defines": [
+      "R-001"
+     ],
+     "hash": "ff801013799e1b2482d4e1fb4a525ea7e1da1d3e83658ab722e43ff23c4da002",
+     "id": "00-context.md#7-risks-r-summary",
+     "level": 2,
+     "own_hash": "63d36a038c7b0f89493808a7d780084064f425074a3e81599913ab29021092ff",
+     "own_tokens": 79,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [
+      "D-002"
+     ],
+     "title": "7. Risks (R-) summary",
+     "tokens": 79
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "20310b14828006acb18d86946ee80c22e9812c809e3294b7bbe51743cde88dba",
+     "id": "00-context.md#8-glossary",
+     "level": 2,
+     "own_hash": "89ee97275a751002c19b7d09d7d9a1969a4d9dc6177df90c346cb5b48cceba62",
+     "own_tokens": 15,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "8. Glossary",
+     "tokens": 15
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "f2d701d0c2df261d3abcf30981ba22961ab27af1ffa4651b6b302b15ced44428",
+     "id": "00-context.md#9-confidence-legend",
+     "level": 2,
+     "own_hash": "1957df4a5a87f8d25c802543408cca3ae0286b8db945e3aee0600415d8344a0e",
+     "own_tokens": 28,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "9. Confidence legend",
+     "tokens": 28
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "2bbe78f201f8919bbbc7b89d280d7b1f02c874d7988fa0cf5d118bdedaa4b0a5",
+     "id": "00-context.md#10-next-steps",
+     "level": 2,
+     "own_hash": "05e8ba0ff48a09a04d7f7ca20a47d22cf563755bfc0ed19fdf58261dff9639bd",
+     "own_tokens": 16,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "10. Next steps",
+     "tokens": 16
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "44035f2f1bceb8c98f5e733746e22b6603237669677209caf2b2218c375f4d85",
+     "id": "00-context.md#11-session-log",
+     "level": 2,
+     "own_hash": "5c1a1513e629e4e180788cd69ab0495c6a05442fdae8d91b12fcb9fd9b896cb2",
+     "own_tokens": 25,
+     "parent": "00-context.md#project-context-living-document",
+     "placeholders": [],
+     "refs": [],
+     "title": "11. Session log",
+     "tokens": 25
+    }
+   ],
+   "summary": "[project and goal] \u00b7 [current phase and milestone] \u00b7 [top open decisions]",
+   "summary_checked_hash": "ba4988c33e31f5e821e958dd638e2017cf2c13a662423d5cf1ce9a8c43bec88c",
+   "tokens": 976
+  },
+  "03-ai-requirements.md": {
+   "hash": "0cf2cb784a9babd6a65d6cc7606593039541a96db1ef5f2769bb9a0d453bd34e",
+   "nodes": [
+    {
+     "children": [
+      "03-ai-requirements.md#ai-requirements"
+     ],
+     "defines": [],
+     "hash": "0cf2cb784a9babd6a65d6cc7606593039541a96db1ef5f2769bb9a0d453bd34e",
+     "id": "03-ai-requirements.md#_top",
+     "level": 0,
+     "own_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "own_tokens": 0,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 861
+    },
+    {
+     "children": [
+      "03-ai-requirements.md#1-capability-map-ai-vs-code",
+      "03-ai-requirements.md#2-ai-task-specifications",
+      "03-ai-requirements.md#3-model-strategy",
+      "03-ai-requirements.md#4-ai-gateway-requirements",
+      "03-ai-requirements.md#5-prompt-and-tool-management",
+      "03-ai-requirements.md#6-grounding-trust-and-explainability",
+      "03-ai-requirements.md#7-cost-and-latency-budget",
+      "03-ai-requirements.md#8-resilience",
+      "03-ai-requirements.md#9-safety-and-misuse",
+      "03-ai-requirements.md#10-improvement-loop",
+      "03-ai-requirements.md#11-key-decisions-adr-links",
+      "03-ai-requirements.md#12-open-questions-and-assumptions"
+     ],
+     "defines": [],
+     "hash": "b91f99a381667605954e97a84120a00062a7ff39358f6b1e81fad65b740a4fd5",
+     "id": "03-ai-requirements.md#ai-requirements",
+     "level": 1,
+     "own_hash": "acb892e391c29009e1d7a0764b98385884a6f2660b1bddc78c1c44e4077ba87b",
+     "own_tokens": 64,
+     "parent": "03-ai-requirements.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "AI Requirements",
+     "tokens": 861
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "5b499743c1049def523e36443c7f5c641a033429c7f7d15285e0eeedfe58a3e0",
+     "id": "03-ai-requirements.md#1-capability-map-ai-vs-code",
+     "level": 2,
+     "own_hash": "51a663a4b8f63e13d45eb1c4b38cf1d76f1112421f5f11395b43fbcb55f88d53",
+     "own_tokens": 44,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "1. Capability map: AI vs. code",
+     "tokens": 44
+    },
+    {
+     "children": [
+      "03-ai-requirements.md#ai-1-name"
+     ],
+     "defines": [],
+     "hash": "74a352db86b795f9105e1f18b879beb8008c818c53fe53a17b393f6e8c3e1dd0",
+     "id": "03-ai-requirements.md#2-ai-task-specifications",
+     "level": 2,
+     "own_hash": "5f3b1baaeccafd81efc87b0e9a76809572f7a14319cc72398edd3ceebcc6535a",
+     "own_tokens": 12,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "2. AI task specifications",
+     "tokens": 152
+    },
+    {
+     "children": [],
+     "defines": [
+      "AI-1"
+     ],
+     "hash": "0ffd78693a1ffad922f9c8fa194994fa920f532fabda2b9fa34d162bd0e2615e",
+     "id": "03-ai-requirements.md#ai-1-name",
+     "level": 3,
+     "own_hash": "1e46b5c49792e96d40efa8dd4844abc86c74951e074b1e42e06a842c57666b01",
+     "own_tokens": 140,
+     "parent": "03-ai-requirements.md#2-ai-task-specifications",
+     "placeholders": [],
+     "refs": [],
+     "title": "AI-1: [name]",
+     "tokens": 140
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "60eb8c6655a78db7d021566b1676a19b0a07e61d218d53e05e8f5ddbbc84b334",
+     "id": "03-ai-requirements.md#3-model-strategy",
+     "level": 2,
+     "own_hash": "a29be44d0c5da280815268b121ac14ac68b2256358cc49106bc8b5b9c26a70bf",
+     "own_tokens": 140,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [
+      "E-009",
+      "L-004",
+      "V-001"
+     ],
+     "title": "3. Model strategy",
+     "tokens": 140
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "aad7c937944644863b03889646d36873b488c002681456beca6476402e4b831d",
+     "id": "03-ai-requirements.md#4-ai-gateway-requirements",
+     "level": 2,
+     "own_hash": "44286ad3fd590b089fca892fded298417f2b2ed7483381b4f6eae48c9a239335",
+     "own_tokens": 49,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "4. AI gateway requirements",
+     "tokens": 49
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "93787654e79ff2126a7c3cd81eae378d5abfb353a8697ee06a5636b8fd47e1df",
+     "id": "03-ai-requirements.md#5-prompt-and-tool-management",
+     "level": 2,
+     "own_hash": "80d78eae3ff5333d14a6217f2ab48d02bb55df27e740d8933ec9a5c5b416f2c4",
+     "own_tokens": 63,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "5. Prompt and tool management",
+     "tokens": 63
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "756dbccaeca06e16cf6e47ce06427cae0ad42e6e12f6ccc2c6ba76917abaee56",
+     "id": "03-ai-requirements.md#6-grounding-trust-and-explainability",
+     "level": 2,
+     "own_hash": "1c8bb84ec72dc7dae296fc064b9eb9022e570ee664fe3e6f1388faba8e298536",
+     "own_tokens": 93,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "6. Grounding, trust and explainability",
+     "tokens": 93
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "c3980ce8483b76289f7eea9ac386e5d2e7f886361c0ee5814aaf988ef8d6beae",
+     "id": "03-ai-requirements.md#7-cost-and-latency-budget",
+     "level": 2,
+     "own_hash": "aed89aa3ca182bd6b43d271b11e3657925ea47d3ba8ac79cef0357d4670684fe",
+     "own_tokens": 93,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "7. Cost and latency budget",
+     "tokens": 93
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "13c61a67bdd31800c0ead0b6dd3e3011d77e4ebad9d1763f823440ecbed0dfda",
+     "id": "03-ai-requirements.md#8-resilience",
+     "level": 2,
+     "own_hash": "35a7a725db65d11041418c33ef41f4b6b24533122d6669ad187e483c4ed8d6ec",
+     "own_tokens": 47,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "8. Resilience",
+     "tokens": 47
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "6a450c014202af0c3b65a27c76ed27be523336d7c4f8fea4bf9c3150b41dbbfd",
+     "id": "03-ai-requirements.md#9-safety-and-misuse",
+     "level": 2,
+     "own_hash": "b3887a35546e6861da15e09aaac2c8c51c5b8c02b603537290ed2a7fd6149d73",
+     "own_tokens": 40,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "9. Safety and misuse",
+     "tokens": 40
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "4929f836b4882f2275c8cffe86a77dd32a4ebacd4da417f05b8b56af56ce50a7",
+     "id": "03-ai-requirements.md#10-improvement-loop",
+     "level": 2,
+     "own_hash": "203c7e12ef40cd7bdd9a47cdcf6fe0eadccb11f87d31db81568cb04e6b7c93c0",
+     "own_tokens": 41,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "10. Improvement loop",
+     "tokens": 41
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "0e290e066d8f1c4ff21886e715f8bd11502cc0f4886c75794b4e073adad01c6a",
+     "id": "03-ai-requirements.md#11-key-decisions-adr-links",
+     "level": 2,
+     "own_hash": "0c3abfaff21783932015b5186d065e36840cc3c1c2a28105268c77c8dfb9b29e",
+     "own_tokens": 25,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "11. Key decisions (ADR links)",
+     "tokens": 25
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "88aea58de24526b86f82700c82390bbb57248decc170d698b883d26c9314f606",
+     "id": "03-ai-requirements.md#12-open-questions-and-assumptions",
+     "level": 2,
+     "own_hash": "23641522828c1b6da8a43a0edc699d679272ed460a2cebc985663d9a61453786",
+     "own_tokens": 10,
+     "parent": "03-ai-requirements.md#ai-requirements",
+     "placeholders": [],
+     "refs": [],
+     "title": "12. Open questions and assumptions",
+     "tokens": 10
+    }
+   ],
+   "summary": "[where AI is used] \u00b7 [where it is not] \u00b7 [key guardrails]",
+   "summary_checked_hash": "db58154a0099dad8ae3f41d6afe914517fd2eba736c56d724bc27e6ee2c1d348",
+   "tokens": 861
+  },
+  "15-evidence-and-validation-log.md": {
+   "append_only_rows": {
+    "E-001": "0b1ca25746a3c89070b7e7c886a38d4148a6ce32cc790fdf0d4075e9aa6bf5a4",
+    "E-002": "968db28ef70f23b62d7b04e639931c24a3e2733fc13f2a699140d9f236e1802c",
+    "E-003": "4a60ec1921fbcb56132bd8cab9da3ea6f1cbdf6289ebe9eae9988ac6d0a2478a",
+    "E-004": "394e5c64c73710cd995234a1d9c78fabf69437d0529c0376e2a8d6787bdf1247",
+    "E-005": "99a05eb9bfc52eef141275de4fec7b7cce84581234772a9a96fbba5ef0963af6",
+    "E-006": "e782a4b3844a42600da347ab14263740155d8dd824de849ebcd9e003f867ddf7",
+    "E-007": "2d50bf4e2c8333b03eb6bf990ce2a38891e7ae1fe57aaf5ad039b177c29b1806",
+    "E-008": "d7ed9b0c40c201ecf14ad3036cd814467a5da78114fdffcda721d5356f7a29d5",
+    "E-009": "8d7da8ad18c51c60d056bd55e565a860f2d5eabf5521e5eea4dff53469631c56",
+    "L-001": "f712314edb2d91e5c99949f1ea2c3e3ae21152ca99e282219729541b806d5cf7",
+    "L-002": "dae03c4e51ae9506467afdcaf908f10be0f057744e628bb81bd0c797f4bc47cf",
+    "L-003": "dd8afa6ff369504e08e06bb73a23e3b5996c9e5b2e30bf95e4d7a5675e3032af",
+    "L-004": "290b5e86eb79a85663fe23a8d5e653d0edecdff4ebaeb10fa00a69c351177131",
+    "L-005": "236d25f41cf4715891afbcdf4897bc936b7f3a209e526064de3e17e812e1798a",
+    "U-001": "59eb0a39957d348659f08609d788ddff88644bca1a63f776bb0bec1cb6e26305",
+    "U-002": "3856f7955763d39de74973fbddd954f6f8bd3d09fa79cf2442d93232aa3bfd13",
+    "U-003": "d312788dec2a8138b94c8d3ee7a3773b543c1a14e4a4b0d0d826eae6f3294aa1",
+    "U-004": "c6703e333e421d62daa6f522d193fb6538e4b66435f33ff97a6c23245cc32430",
+    "U-005": "d74de6a9cd1a82983340953bd0ecebf61ee6970875992ada287477cbd3a0f342",
+    "V-001": "0d59914408d6b6eeb7bb46826b0d7a98aead5a3c7f61232186970a34da68120d",
+    "VAL-001": "939b302d14741c93b127d982a15a54d07904c973405ec1fff9b08c094d32763a",
+    "VAL-002": "483aabe31088762d79d9caf8a4387515afaa843096c80109076245264e5640bc",
+    "VAL-003": "4ceb0b0e2422db827c71cb21b0f6514880398a6c03fd6d5fac7c02ab07cb6c1b",
+    "VAL-004": "1aaea9ab37e13b6378c81ae29243facc112e8d2947f77daa9f70276e57dc54d2",
+    "X-001": "f2e9d93be4a34505a8713452fe8a617f8f464e6c312a37e8eae0db30e7e4a8ec"
+   },
+   "hash": "3bf938ce5404f08c3c1d5a7d513075d50412f288e93d308a3581546f99172246",
+   "nodes": [
+    {
+     "children": [
+      "15-evidence-and-validation-log.md#evidence-and-validation-log"
+     ],
+     "defines": [],
+     "hash": "3bf938ce5404f08c3c1d5a7d513075d50412f288e93d308a3581546f99172246",
+     "id": "15-evidence-and-validation-log.md#_top",
+     "level": 0,
+     "own_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "own_tokens": 0,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 3716
+    },
+    {
+     "children": [
+      "15-evidence-and-validation-log.md#0-summary-refreshed-at-each-phase-end-and-at-final-audit",
+      "15-evidence-and-validation-log.md#1-web-research-log-e",
+      "15-evidence-and-validation-log.md#2-connector-mcp-log-c",
+      "15-evidence-and-validation-log.md#3-user-provided-evidence-u",
+      "15-evidence-and-validation-log.md#4-data-backed-analyses-v",
+      "15-evidence-and-validation-log.md#5-validation-checks-val",
+      "15-evidence-and-validation-log.md#6-cross-question-log-x",
+      "15-evidence-and-validation-log.md#7-limitations-and-unverified-items-l",
+      "15-evidence-and-validation-log.md#8-citation-ledger-claims-evidence",
+      "15-evidence-and-validation-log.md#9-assumption-validation-status",
+      "15-evidence-and-validation-log.md#10-recheck-schedule",
+      "15-evidence-and-validation-log.md#11-final-audit-phase-11"
+     ],
+     "defines": [],
+     "hash": "2467632c209bff27e90dac908c6d824dea04b4ae823adaa54964fea8af8ed5db",
+     "id": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "level": 1,
+     "own_hash": "506baafdf0035a3a2556ad614b33c7a50d99f03e69cdba4658df467249c6006c",
+     "own_tokens": 213,
+     "parent": "15-evidence-and-validation-log.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "Evidence and Validation Log",
+     "tokens": 3716
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "2b0ad5b4e930d4ee744b039469470530677088db54003cd199d28d9ae2ed5ea0",
+     "id": "15-evidence-and-validation-log.md#0-summary-refreshed-at-each-phase-end-and-at-final-audit",
+     "level": 2,
+     "own_hash": "88d7411410e41676b011b957a5d11483e7133255cfee0070367419683367c4e0",
+     "own_tokens": 137,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "0. Summary (refreshed at each phase end and at final audit)",
+     "tokens": 137
+    },
+    {
+     "children": [
+      "15-evidence-and-validation-log.md#null-and-inconclusive-searches"
+     ],
+     "defines": [
+      "E-001",
+      "E-002",
+      "E-003",
+      "E-004",
+      "E-005",
+      "E-006",
+      "E-007",
+      "E-008",
+      "E-009"
+     ],
+     "hash": "2ee313963d21da5419bee4c6cad822650b703e3eea967262e4247f909b98c040",
+     "id": "15-evidence-and-validation-log.md#1-web-research-log-e",
+     "level": 2,
+     "own_hash": "584e3fe8926eca1949ca001971647257c2620b06243a862ed5ad8ed7ace43659",
+     "own_tokens": 1516,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [
+      "Q-001",
+      "V-001",
+      "X-001"
+     ],
+     "title": "1. Web research log (E-)",
+     "tokens": 1552
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "763306059d228ffbee309670bd3c4b263ab36b20512cc681ae44bec0666e93a0",
+     "id": "15-evidence-and-validation-log.md#null-and-inconclusive-searches",
+     "level": 3,
+     "own_hash": "89dba2f3effbeeebebed72d1d813fe3e10f96d3cb389788cf247a6266e9f8547",
+     "own_tokens": 36,
+     "parent": "15-evidence-and-validation-log.md#1-web-research-log-e",
+     "placeholders": [],
+     "refs": [],
+     "title": "Null and inconclusive searches",
+     "tokens": 36
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "1e036d2f0a1465bd18c5e5b637e97aa516ebafe73441dc7ba8a55b540ae34791",
+     "id": "15-evidence-and-validation-log.md#2-connector-mcp-log-c",
+     "level": 2,
+     "own_hash": "d480168f91b1a9b20303585815a21e3507591044c0e6868ba89b061ad110b73b",
+     "own_tokens": 77,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [
+      "C-001"
+     ],
+     "refs": [],
+     "title": "2. Connector / MCP log (C-)",
+     "tokens": 77
+    },
+    {
+     "children": [],
+     "defines": [
+      "U-001",
+      "U-002",
+      "U-003",
+      "U-004",
+      "U-005"
+     ],
+     "hash": "0be3c1b7b5bb09dc6a4af1c9e049e1d53780a3f57c5f3307bcba139c836a630d",
+     "id": "15-evidence-and-validation-log.md#3-user-provided-evidence-u",
+     "level": 2,
+     "own_hash": "672e0d565ab3dda3948c065683eac0c5a9b51af9972ccb23cd976cb348825deb",
+     "own_tokens": 272,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "3. User-provided evidence (U-)",
+     "tokens": 272
+    },
+    {
+     "children": [],
+     "defines": [
+      "V-001"
+     ],
+     "hash": "1c7eb996826f5e37ae823b5b654688c742f1ef087f1e412bc2a68a6ef916e1e2",
+     "id": "15-evidence-and-validation-log.md#4-data-backed-analyses-v",
+     "level": 2,
+     "own_hash": "a32794eff4acf645dd612bb071e4b7a79d5e8651d1356cc9b91e8ef8f6decb12",
+     "own_tokens": 208,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [
+      "A-001",
+      "A-004",
+      "E-009"
+     ],
+     "title": "4. Data-backed analyses (V-)",
+     "tokens": 208
+    },
+    {
+     "children": [],
+     "defines": [
+      "VAL-001",
+      "VAL-002",
+      "VAL-003",
+      "VAL-004"
+     ],
+     "hash": "e6a331bf75b6d8de76e5924370a63eb79724492a47f837c07763fd3140df595a",
+     "id": "15-evidence-and-validation-log.md#5-validation-checks-val",
+     "level": 2,
+     "own_hash": "fce2494e88eb87c8f49ed1d4a9c3e615a5a905719e33695a1a4e5eca0c0ede42",
+     "own_tokens": 302,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-002",
+      "E-008",
+      "E-009",
+      "L-004",
+      "V-001"
+     ],
+     "title": "5. Validation checks (VAL-)",
+     "tokens": 302
+    },
+    {
+     "children": [],
+     "defines": [
+      "X-001"
+     ],
+     "hash": "f608cde6aa831d1fdeeb08ea6ef69bc8566139e7a3cb8bdfc3407a0db7fda7c6",
+     "id": "15-evidence-and-validation-log.md#6-cross-question-log-x",
+     "level": 2,
+     "own_hash": "d5d37c29e35df4d0bdf7680b76bc272ccf06b6fac4a33e5901dc0df6d06fa520",
+     "own_tokens": 153,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [
+      "Q-001"
+     ],
+     "title": "6. Cross-question log (X-)",
+     "tokens": 153
+    },
+    {
+     "children": [],
+     "defines": [
+      "L-001",
+      "L-002",
+      "L-003",
+      "L-004",
+      "L-005"
+     ],
+     "hash": "2373255f43fdfe2b9fc3db4a4d23d38d9b87622d50876053ff03620f6c75f68d",
+     "id": "15-evidence-and-validation-log.md#7-limitations-and-unverified-items-l",
+     "level": 2,
+     "own_hash": "6800f876b9b0df1c95b2210240aa62b77b762700bb404f1465a72ce2c1436411",
+     "own_tokens": 488,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "7. Limitations and unverified items (L-)",
+     "tokens": 488
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d46cb80ea6c64ef716be9720e87e4e0ed191e6bd623f5ce326e2e34a938fd1c5",
+     "id": "15-evidence-and-validation-log.md#8-citation-ledger-claims-evidence",
+     "level": 2,
+     "own_hash": "99c6524194b3a05ec0dd548c0179dfc2d89a9bf1cd742ec9e60e96a32636395a",
+     "own_tokens": 41,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "8. Citation ledger (claims \u2192 evidence)",
+     "tokens": 41
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "32669f89d8c0ac3bbdfddf39aaf6b83836458e2f56f73f12a0bba4fab6cdcd78",
+     "id": "15-evidence-and-validation-log.md#9-assumption-validation-status",
+     "level": 2,
+     "own_hash": "cf57c2ff9bdc989bd0e6276b855c1c05927cc1b668552614397485087463615b",
+     "own_tokens": 45,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [
+      "A-001"
+     ],
+     "title": "9. Assumption validation status",
+     "tokens": 45
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "e63fca14d878caac3234b6d1ea2ab75cf4600daf27b1e1f32a367ecccef5ff90",
+     "id": "15-evidence-and-validation-log.md#10-recheck-schedule",
+     "level": 2,
+     "own_hash": "6ebbc73adffa89323bf5c72e49779f4260f8362717581aa678da6ba4fb68758e",
+     "own_tokens": 61,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "10. Recheck schedule",
+     "tokens": 61
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "6a46ad4853f6130f0135b78e00aee4be914e24544d4d70d10f29db6340295609",
+     "id": "15-evidence-and-validation-log.md#11-final-audit-phase-11",
+     "level": 2,
+     "own_hash": "876f6c43dd65fd82c8eae691d4bb2e561f655b401cf02e196850adf0ac746283",
+     "own_tokens": 167,
+     "parent": "15-evidence-and-validation-log.md#evidence-and-validation-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "11. Final audit (Phase 11)",
+     "tokens": 167
+    }
+   ],
+   "summary": "[number of sources and connector reads] \u00b7 [weakest evidence behind the biggest decision] \u00b7 [open limitations]",
+   "summary_checked_hash": "88ff09efef897abceebdc1092d622538d2a779a394f0ba435198f698dc753dfe",
+   "tokens": 3716
+  },
+  "16-compliance-profile.md": {
+   "hash": "b49e3d678a954ace8602c3a7eab9cabd03754d08e7b31dba4f05c6f80dbcdff3",
+   "nodes": [
+    {
+     "children": [
+      "16-compliance-profile.md#compliance-profile"
+     ],
+     "defines": [],
+     "hash": "b49e3d678a954ace8602c3a7eab9cabd03754d08e7b31dba4f05c6f80dbcdff3",
+     "id": "16-compliance-profile.md#_top",
+     "level": 0,
+     "own_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "own_tokens": 0,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 1738
+    },
+    {
+     "children": [
+      "16-compliance-profile.md#1-compass-reading",
+      "16-compliance-profile.md#2-team-library-check",
+      "16-compliance-profile.md#3-regime-register",
+      "16-compliance-profile.md#4-baseline-if-jurisdiction-is-unknown-or-broad",
+      "16-compliance-profile.md#5-jurisdiction-tagged-data-flows",
+      "16-compliance-profile.md#6-obligations-to-requirements",
+      "16-compliance-profile.md#7-ai-specific-obligations",
+      "16-compliance-profile.md#8-policy-packs-compliance-as-configuration",
+      "16-compliance-profile.md#9-data-subject-and-user-rights-process",
+      "16-compliance-profile.md#10-contracts-and-certifications-roadmap",
+      "16-compliance-profile.md#11-incident-and-breach-notification-matrix",
+      "16-compliance-profile.md#12-records-and-assessments",
+      "16-compliance-profile.md#13-legal-review-log",
+      "16-compliance-profile.md#14-open-questions-and-assumptions",
+      "16-compliance-profile.md#15-recheck-schedule",
+      "16-compliance-profile.md#16-proposed-regime-cards"
+     ],
+     "defines": [],
+     "hash": "f96dde589d21ffbd1d7dc01ef268665c7ce548a635f1c547499272175be14c34",
+     "id": "16-compliance-profile.md#compliance-profile",
+     "level": 1,
+     "own_hash": "66110f2aeb2d1598b096df9616f1c2d107fa56301a78365e54363921af19dcc7",
+     "own_tokens": 147,
+     "parent": "16-compliance-profile.md#_top",
+     "placeholders": [],
+     "refs": [
+      "Q-001"
+     ],
+     "title": "Compliance Profile",
+     "tokens": 1738
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "1402c038f8119dee160a1c7ceef52562da5df3c5577657fd955498441652ac4e",
+     "id": "16-compliance-profile.md#1-compass-reading",
+     "level": 2,
+     "own_hash": "ca93e692ee3710e8371ab2421c081d765c5d5523ae3c7294fe5cc3976a33cf94",
+     "own_tokens": 225,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [
+      "U-001",
+      "U-002",
+      "U-003",
+      "U-004",
+      "U-005",
+      "X-001"
+     ],
+     "title": "1. Compass reading",
+     "tokens": 225
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "2cf60100ccc87d9efc14084574288aeeae143483a36a3ef7ef699578f16b23ef",
+     "id": "16-compliance-profile.md#2-team-library-check",
+     "level": 2,
+     "own_hash": "c47df195e72060e9ee39809bc06cb466893cc7b1dfd7c5fa5d732a6a10291073",
+     "own_tokens": 56,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-007"
+     ],
+     "title": "2. Team library check",
+     "tokens": 56
+    },
+    {
+     "children": [
+      "16-compliance-profile.md#3-1-negative-findings"
+     ],
+     "defines": [],
+     "hash": "6d927a31773421e2297938ebf861a5b4ed3b010fd5e493ee626bb015846f322d",
+     "id": "16-compliance-profile.md#3-regime-register",
+     "level": 2,
+     "own_hash": "92d5b77c37be7d2842c83fc01e601f917afa97716c0f35cb28e4b48ea1eaf978",
+     "own_tokens": 231,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-004",
+      "E-005",
+      "E-006",
+      "E-007",
+      "L-001",
+      "L-002"
+     ],
+     "title": "3. Regime register",
+     "tokens": 283
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "0f4799c85ecb49534d59b918fc71f1071322fea68826af1ee4a9009867fd45f6",
+     "id": "16-compliance-profile.md#3-1-negative-findings",
+     "level": 3,
+     "own_hash": "f1ac8c2ea6c0f26bc4b3ed956d6b391ee1af18255d7b84272605f6745c99cc77",
+     "own_tokens": 52,
+     "parent": "16-compliance-profile.md#3-regime-register",
+     "placeholders": [],
+     "refs": [],
+     "title": "3.1 Negative findings",
+     "tokens": 52
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "4a22bbcbf425d184b5b1b3197e44959b4e3a03547025dd3a81ce867c17517e39",
+     "id": "16-compliance-profile.md#4-baseline-if-jurisdiction-is-unknown-or-broad",
+     "level": 2,
+     "own_hash": "57a4641287849f49c5d1a928ac79eced012bbcd14ea199bc45e06fb7f28c1076",
+     "own_tokens": 141,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [
+      "D-002",
+      "E-007",
+      "X-001"
+     ],
+     "title": "4. Baseline (if jurisdiction is unknown or broad)",
+     "tokens": 141
+    },
+    {
+     "children": [
+      "16-compliance-profile.md#5-1-cross-border-transfer-register",
+      "16-compliance-profile.md#5-2-sub-processor-register"
+     ],
+     "defines": [],
+     "hash": "ff6cbc3d9ad3a207ae781996b2b9c0a5e09247d45894fdc6cd4110cf64f870ed",
+     "id": "16-compliance-profile.md#5-jurisdiction-tagged-data-flows",
+     "level": 2,
+     "own_hash": "3832c51e90e1ff1ba01eac186918ce1fd2b54ae2e2ba430635731008687fec7d",
+     "own_tokens": 130,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "5. Jurisdiction-tagged data flows",
+     "tokens": 203
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "e156b41699268ab8cd22776e2a72400da0048c7051bb0065fc6e21f061d73cf3",
+     "id": "16-compliance-profile.md#5-1-cross-border-transfer-register",
+     "level": 3,
+     "own_hash": "5e7ffec1b9e4362eeb0819399652b0618e4f50ba58383c92edb8d3f376d8dde4",
+     "own_tokens": 36,
+     "parent": "16-compliance-profile.md#5-jurisdiction-tagged-data-flows",
+     "placeholders": [],
+     "refs": [],
+     "title": "5.1 Cross-border transfer register",
+     "tokens": 36
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "2836c80a70f14335789e45a5a25eba4c855d92c4496cf9c0940d628b2bbea6ee",
+     "id": "16-compliance-profile.md#5-2-sub-processor-register",
+     "level": 3,
+     "own_hash": "ec7da1da390ff146d5857e22a3f4761dd7026f6928fb4a1b184f6cd9f10ce637",
+     "own_tokens": 37,
+     "parent": "16-compliance-profile.md#5-jurisdiction-tagged-data-flows",
+     "placeholders": [],
+     "refs": [],
+     "title": "5.2 Sub-processor register",
+     "tokens": 37
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "45c54fda26c8ea36405c7cfdce09dabda7bdca1c75bbae866f4256aa364e99b6",
+     "id": "16-compliance-profile.md#6-obligations-to-requirements",
+     "level": 2,
+     "own_hash": "864b3df333367fc306c16f7f0ea9a8a01f6f5f1960d421d8b467bbfcd2f8d9c3",
+     "own_tokens": 173,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-004",
+      "E-007",
+      "NFR-10",
+      "NFR-11",
+      "NFR-12"
+     ],
+     "title": "6. Obligations to requirements",
+     "tokens": 173
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "e320c9d1db73d73b2d2f00f9e425417c42e05eb20729596f66f9d1567a0efc39",
+     "id": "16-compliance-profile.md#7-ai-specific-obligations",
+     "level": 2,
+     "own_hash": "d677a3172333bb1dec65ea42462a9f152e01ebd49c8e44311a07a14ac0b063d3",
+     "own_tokens": 61,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "7. AI-specific obligations",
+     "tokens": 61
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "52e6a0fc82c283e9805041352d22331ba4b1b7bab1cd5957d50c15a9f135cdad",
+     "id": "16-compliance-profile.md#8-policy-packs-compliance-as-configuration",
+     "level": 2,
+     "own_hash": "deef4ba71588bacca02b1210a240c1120ae9293283bcaca8c718b88d40fce7d6",
+     "own_tokens": 98,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "8. Policy packs (compliance as configuration)",
+     "tokens": 98
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "ea57871a89e718e91703f71980c81ea47ee47f0295b557491107b8fb4bb4034e",
+     "id": "16-compliance-profile.md#9-data-subject-and-user-rights-process",
+     "level": 2,
+     "own_hash": "43cd1a6e9b57a786e0db1509ce59e2f6c7699cdf20c12e90ccee5ae5916528ff",
+     "own_tokens": 51,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "9. Data-subject and user rights process",
+     "tokens": 51
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d65f4bd2bfb5307dd6ef917e7fd886f1ac8922a72f7380b86925134a5092e9b0",
+     "id": "16-compliance-profile.md#10-contracts-and-certifications-roadmap",
+     "level": 2,
+     "own_hash": "b7cc58d12db3d5bbe97457f0db4955eec8ebdfed5b3574e49245fcab17e072e6",
+     "own_tokens": 65,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "10. Contracts and certifications roadmap",
+     "tokens": 65
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d3483e7d6b9980e9242d4fa23bbae6af77795453104c68e88d12dcc03ba03e75",
+     "id": "16-compliance-profile.md#11-incident-and-breach-notification-matrix",
+     "level": 2,
+     "own_hash": "e8a2f17e1d0f119068f50be40e4c9e7436bfe68922c36de8c6cd5cffbd2a4c1e",
+     "own_tokens": 42,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "11. Incident and breach notification matrix",
+     "tokens": 42
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "ff9c02c2b3e18a083ea9bd441488b5b670e17e73b7b4247ab3dc9f949d901b66",
+     "id": "16-compliance-profile.md#12-records-and-assessments",
+     "level": 2,
+     "own_hash": "50794b3d6a39f3575ea77535c3bc008d980b443fc34ea830456d5e74e89c3716",
+     "own_tokens": 58,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "12. Records and assessments",
+     "tokens": 58
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "cd12ee6b5fd8491a2586b91260f456be418319d09f33d2515041c1247cec49b4",
+     "id": "16-compliance-profile.md#13-legal-review-log",
+     "level": 2,
+     "own_hash": "3580a1dbcc0e6bdd9bd22828910e1c98c635c5105f25fc1c247353db2269de88",
+     "own_tokens": 26,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "13. Legal review log",
+     "tokens": 26
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "c975bbd065ca5c6bd8fb7f7f71c9129f960c1e6b222d7087bae84ab99b3cfc9b",
+     "id": "16-compliance-profile.md#14-open-questions-and-assumptions",
+     "level": 2,
+     "own_hash": "289940021a0c02a80acc382639ec4ae4c1bfe11367269cd8fe88bb2fbc7abff7",
+     "own_tokens": 15,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "14. Open questions and assumptions",
+     "tokens": 15
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "8b98607db0b4174c617b1305b4235483b7f6327c1cc1fb0c372711ea91e6ca2a",
+     "id": "16-compliance-profile.md#15-recheck-schedule",
+     "level": 2,
+     "own_hash": "f73d82d43a43142f53100d6cdae07b2e294455a9ca451d0b007d23dd791a04e8",
+     "own_tokens": 62,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "15. Recheck schedule",
+     "tokens": 62
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "74b7e47a0ceacf5246cf1310529d3418dd7012802d1ae3448721ff15e75f57cf",
+     "id": "16-compliance-profile.md#16-proposed-regime-cards",
+     "level": 2,
+     "own_hash": "a7f4e4e2539457bb3a8a816b853eceb5008092e284716ecfecaff85ea7776a01",
+     "own_tokens": 32,
+     "parent": "16-compliance-profile.md#compliance-profile",
+     "placeholders": [],
+     "refs": [],
+     "title": "16. Proposed regime cards",
+     "tokens": 32
+    }
+   ],
+   "summary": "India, US (federal) and UK users incl. children 10-17 \u00b7 DPDP and COPPA researched, UK and EU leads unverified \u00b7 counsel needed on child-data exemptions (Q-001)",
+   "summary_checked_hash": "b49e3d678a954ace8602c3a7eab9cabd03754d08e7b31dba4f05c6f80dbcdff3",
+   "tokens": 1738
+  },
+  "17-decision-log.md": {
+   "hash": "3ed9c369e65147de36eb9a39156a44eac8f81b99a7b80fdd2a390389d50f72a3",
+   "nodes": [
+    {
+     "children": [
+      "17-decision-log.md#decision-log"
+     ],
+     "defines": [],
+     "hash": "3ed9c369e65147de36eb9a39156a44eac8f81b99a7b80fdd2a390389d50f72a3",
+     "id": "17-decision-log.md#_top",
+     "level": 0,
+     "own_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "own_tokens": 0,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 1016
+    },
+    {
+     "children": [
+      "17-decision-log.md#1-pending-your-ok",
+      "17-decision-log.md#2-decision-log",
+      "17-decision-log.md#3-waivers-of-the-quality-floor",
+      "17-decision-log.md#4-digest-history",
+      "17-decision-log.md#5-review-first-for-a-human-developer-or-reviewer",
+      "17-decision-log.md#6-revisit-schedule"
+     ],
+     "defines": [],
+     "hash": "7b0ca1e961e67a142a830d9bc60ab33c8b8e1c76934adda94db090ad9cd13417",
+     "id": "17-decision-log.md#decision-log",
+     "level": 1,
+     "own_hash": "5b2628024b2b471abf79354c74531f9f60c9d898bd4102d58746b9d0b4574fee",
+     "own_tokens": 136,
+     "parent": "17-decision-log.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "Decision Log",
+     "tokens": 1016
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d1a4ec14423877ea31d749fbcd44f4cc4d7d6e6e1683e78263c26f1abf45a62c",
+     "id": "17-decision-log.md#1-pending-your-ok",
+     "level": 2,
+     "own_hash": "82c961c0718f4b9c6cb31f0201721f6270b004553aa81b667338ec34ade8f436",
+     "own_tokens": 41,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [],
+     "refs": [
+      "D-002",
+      "D-003",
+      "D-005"
+     ],
+     "title": "1. Pending your OK",
+     "tokens": 41
+    },
+    {
+     "children": [],
+     "defines": [
+      "D-001",
+      "D-002",
+      "D-003",
+      "D-004",
+      "D-005"
+     ],
+     "hash": "2b943fe46d8ac15164874ddc6ae65f46669f1e06eb7393bb3f9622df43a8bdb1",
+     "id": "17-decision-log.md#2-decision-log",
+     "level": 2,
+     "own_hash": "7a0a809e6f66cc9a2a5dce8ed6c8e055c7bc55d369e8f9963a572c72c89336e2",
+     "own_tokens": 626,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-004",
+      "E-007",
+      "E-008",
+      "E-009",
+      "L-004",
+      "Q-001",
+      "U-001",
+      "V-001"
+     ],
+     "title": "2. Decision log",
+     "tokens": 626
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "25380a18e86eebfbfa830c7347a3a79d8910ffe5d3919d023d72c702f155fce7",
+     "id": "17-decision-log.md#3-waivers-of-the-quality-floor",
+     "level": 2,
+     "own_hash": "2eacf7c8b945ff8d93b39f0840e4c8eb5d2c34a72d305146231031359c5a04b5",
+     "own_tokens": 74,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [
+      "W-001"
+     ],
+     "refs": [],
+     "title": "3. Waivers of the quality floor",
+     "tokens": 74
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "46f090fcafc05eb24858a51fd316bec2961204053e4280e1b68d50786affcdec",
+     "id": "17-decision-log.md#4-digest-history",
+     "level": 2,
+     "own_hash": "db56cf76cdb597b4851cf976b456ae9a4a6a6e7fae61ac1c85fc24b54dfb140e",
+     "own_tokens": 61,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "4. Digest history",
+     "tokens": 61
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "07f39dc17d840f16ec67a92e8d73b3109580d13cd1ce06814975ce6677514703",
+     "id": "17-decision-log.md#5-review-first-for-a-human-developer-or-reviewer",
+     "level": 2,
+     "own_hash": "348247af9acd63df9344d7c5b3b1e8a75dc040938927f4b873b96ff761cdea61",
+     "own_tokens": 50,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [],
+     "refs": [
+      "D-002",
+      "D-003",
+      "D-005"
+     ],
+     "title": "5. Review first (for a human developer or reviewer)",
+     "tokens": 50
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "1705b7cb250adc79bfd129f2561aa6cb74ce3b886d132b4c3ce4e2c94e9bf2d8",
+     "id": "17-decision-log.md#6-revisit-schedule",
+     "level": 2,
+     "own_hash": "a550ef522a94a77775158239b792ebb8e14cb7f3845ac85b01baf0916ecb30dd",
+     "own_tokens": 28,
+     "parent": "17-decision-log.md#decision-log",
+     "placeholders": [],
+     "refs": [],
+     "title": "6. Revisit schedule",
+     "tokens": 28
+    }
+   ],
+   "summary": "[N decisions] \u00b7 [N waiting for your OK] \u00b7 [riskiest or least certain decisions]",
+   "summary_checked_hash": "3ed9c369e65147de36eb9a39156a44eac8f81b99a7b80fdd2a390389d50f72a3",
+   "tokens": 1016
+  },
+  "compliance/regimes/in-dpdp.md": {
+   "hash": "5b81c5bf4a4696e228dbf3d2abbc21311596e82255b8cf31729b8c0ec2a6438c",
+   "nodes": [
+    {
+     "children": [
+      "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children"
+     ],
+     "defines": [],
+     "hash": "5b81c5bf4a4696e228dbf3d2abbc21311596e82255b8cf31729b8c0ec2a6438c",
+     "id": "compliance/regimes/in-dpdp.md#_top",
+     "level": 0,
+     "own_hash": "ca70d185841a2799fe6927592c5516a1667cc450a3e66b0c9050d86750a4e19d",
+     "own_tokens": 156,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 740
+    },
+    {
+     "children": [
+      "compliance/regimes/in-dpdp.md#not-legal-advice",
+      "compliance/regimes/in-dpdp.md#triggers",
+      "compliance/regimes/in-dpdp.md#key-obligations-own-words-e-001-e-004-e-005",
+      "compliance/regimes/in-dpdp.md#dates-and-status",
+      "compliance/regimes/in-dpdp.md#open-questions-for-counsel",
+      "compliance/regimes/in-dpdp.md#change-history"
+     ],
+     "defines": [],
+     "hash": "517cbb73096aa6bf99d04996362df6c1afadbd75ed3c491f97c3646c7cf30d79",
+     "id": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "level": 1,
+     "own_hash": "9747633c348f3badeaea93e658c048efa42fac67213ac33b3b837739e3490bf0",
+     "own_tokens": 82,
+     "parent": "compliance/regimes/in-dpdp.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "DPDP Act 2023 and Rules 2025 (children)",
+     "tokens": 584
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "2855ad1df1f95cb3c5b8b827415aff0ac7e869205029cf51ef04a5b2e35c1e00",
+     "id": "compliance/regimes/in-dpdp.md#not-legal-advice",
+     "level": 2,
+     "own_hash": "4ab17aa109abad817ed47cc347a525a8c002afef8f02c31d7ba0d99cf9d7e3a7",
+     "own_tokens": 29,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [],
+     "title": "Not legal advice",
+     "tokens": 29
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "e2318d6de171d29f9639aac238d2cd3984150a5f834437cd93f7f53b9af42238",
+     "id": "compliance/regimes/in-dpdp.md#triggers",
+     "level": 2,
+     "own_hash": "5b6ed26a6df090a3f31a57a04c132252dc909c54a35989ee6594a87220cfae17",
+     "own_tokens": 101,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [],
+     "title": "Triggers",
+     "tokens": 101
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "32ef20d02334f88d3fbfcadc7c91eb1f7b3e441becd75d103864e5bb43d7f542",
+     "id": "compliance/regimes/in-dpdp.md#key-obligations-own-words-e-001-e-004-e-005",
+     "level": 2,
+     "own_hash": "09275be80fc4f23c70d449d64529ce4e9fe570f4fad2f875399c61e5aa02d10a",
+     "own_tokens": 194,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-004",
+      "E-005"
+     ],
+     "title": "Key obligations (own words) [E-001, E-004, E-005]",
+     "tokens": 194
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "b196d5573b79e205a20ab80ef461e8ce34b7a192efba8d2819b719ec54711bfb",
+     "id": "compliance/regimes/in-dpdp.md#dates-and-status",
+     "level": 2,
+     "own_hash": "24b2a9e0315f2c95d1e36241e551ef3e266bc0e66bb59800569b9fa47b7c952b",
+     "own_tokens": 57,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [
+      "E-002",
+      "E-005",
+      "L-001"
+     ],
+     "title": "Dates and status",
+     "tokens": 57
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "b499638437b5cc64c6751bf74fe6f9d24bd5f3c1380075714a374123284f8863",
+     "id": "compliance/regimes/in-dpdp.md#open-questions-for-counsel",
+     "level": 2,
+     "own_hash": "5d700f02d9b5e8c317a2434633278c2acfb854fd97658a597af454f8089cc03d",
+     "own_tokens": 86,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [
+      "L-002",
+      "Q-001"
+     ],
+     "title": "Open questions for counsel",
+     "tokens": 86
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "86003d2804ae26d86ca8338d77807811063c5d5b2363b2818a7232e86eb1857c",
+     "id": "compliance/regimes/in-dpdp.md#change-history",
+     "level": 2,
+     "own_hash": "db1c0d75d66e6138e923f00fb4d685e117342bbf18e6a3f89745adb5ee9b06d4",
+     "own_tokens": 35,
+     "parent": "compliance/regimes/in-dpdp.md#dpdp-act-2023-and-rules-2025-children",
+     "placeholders": [],
+     "refs": [
+      "E-001",
+      "E-005"
+     ],
+     "title": "Change history",
+     "tokens": 35
+    }
+   ],
+   "summary": "India's omnibus privacy law with extra duties for under-18 data \u00b7 applies to services processing digital personal data of people in India \u00b7 biggest implications: verifiable parent consent and a ban on tracking/behavioural monitoring of children, from about May 2027.",
+   "summary_checked_hash": "5b81c5bf4a4696e228dbf3d2abbc21311596e82255b8cf31729b8c0ec2a6438c",
+   "tokens": 740
+  },
+  "compliance/regimes/us-coppa.md": {
+   "hash": "eba7eec95d60242ab6c32f86ddb6bea43d3c022d97210e64d4dda4da5ea27b7c",
+   "nodes": [
+    {
+     "children": [
+      "compliance/regimes/us-coppa.md#coppa-rule-amended-2025"
+     ],
+     "defines": [],
+     "hash": "eba7eec95d60242ab6c32f86ddb6bea43d3c022d97210e64d4dda4da5ea27b7c",
+     "id": "compliance/regimes/us-coppa.md#_top",
+     "level": 0,
+     "own_hash": "101145f6d47c4461f8c2aa7db285bc8aefc50f1ce6c03ff6f31c280036f38ceb",
+     "own_tokens": 130,
+     "parent": null,
+     "placeholders": [],
+     "refs": [],
+     "title": "(top)",
+     "tokens": 566
+    },
+    {
+     "children": [
+      "compliance/regimes/us-coppa.md#not-legal-advice",
+      "compliance/regimes/us-coppa.md#triggers",
+      "compliance/regimes/us-coppa.md#key-obligations-own-words-e-007",
+      "compliance/regimes/us-coppa.md#dates-and-status",
+      "compliance/regimes/us-coppa.md#open-questions-for-counsel",
+      "compliance/regimes/us-coppa.md#change-history"
+     ],
+     "defines": [],
+     "hash": "bc915d3f30ccb13d5c8d12d8677231b05411d41f49ba3a73694d09001e63966c",
+     "id": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "level": 1,
+     "own_hash": "0c30b744d16386aa9e88133479143b4a7b94cd9c1e06658a46603db1dd799361",
+     "own_tokens": 68,
+     "parent": "compliance/regimes/us-coppa.md#_top",
+     "placeholders": [],
+     "refs": [],
+     "title": "COPPA Rule (amended 2025)",
+     "tokens": 436
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "aba9b630ed1bbcfec9345a8399f683b175fe3a6d0df2193433527562424d6edd",
+     "id": "compliance/regimes/us-coppa.md#not-legal-advice",
+     "level": 2,
+     "own_hash": "77c42f99679d6ec7b175337ba109a36b8d8c1cc0a68c194709eaf0ba736415b1",
+     "own_tokens": 24,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [],
+     "title": "Not legal advice",
+     "tokens": 24
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "f1b58d0485f053957692001c28c61012c06d3c44daadbdabe6a36eeba2cbfcc3",
+     "id": "compliance/regimes/us-coppa.md#triggers",
+     "level": 2,
+     "own_hash": "31c107b90b515029d742fab86244db6a4073cab518d8db00257860fdfb1cad03",
+     "own_tokens": 105,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [
+      "E-007"
+     ],
+     "title": "Triggers",
+     "tokens": 105
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "161576a6f490658de89cdceb00977452db48dbf494ab0df5815f1d8a9d242380",
+     "id": "compliance/regimes/us-coppa.md#key-obligations-own-words-e-007",
+     "level": 2,
+     "own_hash": "cddaded08631bc4d2ab5332991b412862e6b14fad7c34121269956df46842c3a",
+     "own_tokens": 108,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [
+      "E-006",
+      "E-007"
+     ],
+     "title": "Key obligations (own words) [E-007]",
+     "tokens": 108
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "4d13a14637cedf7ffa5e13f420ff7c8ae2d885ab2a859d8f9ac77741241c4006",
+     "id": "compliance/regimes/us-coppa.md#dates-and-status",
+     "level": 2,
+     "own_hash": "b377d31b57fe1c38ae0b80088f7cde0a4a7dd1002779ee7c239bb485a4efcdcd",
+     "own_tokens": 26,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [
+      "E-007"
+     ],
+     "title": "Dates and status",
+     "tokens": 26
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "99de2b5cc3d2d5a11d46f38fc669504c8c60c9e03441ba1ac569673abc7accf9",
+     "id": "compliance/regimes/us-coppa.md#open-questions-for-counsel",
+     "level": 2,
+     "own_hash": "d29a22b41650b2d0d15474e8415a20714cb8495a2f0a8b5c4d8c112b1c837b25",
+     "own_tokens": 70,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [],
+     "title": "Open questions for counsel",
+     "tokens": 70
+    },
+    {
+     "children": [],
+     "defines": [],
+     "hash": "d131e380dbe496a621ed041af278cc492345e23d9d86d67b111b261843c5b6c4",
+     "id": "compliance/regimes/us-coppa.md#change-history",
+     "level": 2,
+     "own_hash": "e4aedc97065b046cd1d162a608e7ab47eaaf7be7417fd1ebb50d3bf38e800d56",
+     "own_tokens": 35,
+     "parent": "compliance/regimes/us-coppa.md#coppa-rule-amended-2025",
+     "placeholders": [],
+     "refs": [
+      "E-006",
+      "E-007"
+     ],
+     "title": "Change history",
+     "tokens": 35
+    }
+   ],
+   "summary": "US rule for online services collecting personal information from children under 13 \u00b7 applies to child-directed services and those with actual knowledge \u00b7 needs notice, verifiable parental consent, deletion/retention controls.",
+   "summary_checked_hash": "eba7eec95d60242ab6c32f86ddb6bea43d3c022d97210e64d4dda4da5ea27b7c",
+   "tokens": 566
+  }
+ },
+ "events": [
+  {
+   "event": "rebaselined",
+   "from_manifest_version": 1
+  }
+ ],
+ "index_outline": "h2",
+ "root": "e05309e19d3c82c2d4b8667afce82c3b0a17b5129cb985f9d470dbbbf282465f",
+ "version": 2
+}

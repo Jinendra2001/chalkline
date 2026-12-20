@@ -1,0 +1,32 @@
+name: Bug report (scripts, plugin, install)
+description: A script, the plugin, the install or the CI did not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting. Do not paste secrets, customer data or personal data. Security problems go through the private vulnerability report instead."
+  - type: input
+    id: version
+    attributes:
+      label: Chalkline version
+      placeholder: "2.0.0 (the VERSION file or the release zip name)"
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did it happen?
+      options: ["Claude Code plugin", "Claude Code skill folder", "Claude.ai upload", "Codex", "Google Antigravity", "Project repo scripts or CI", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command or steps to reproduce, with the output
+      render: shell

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chalkline",
+  "version": "2.1.0",
+  "description": "Plan an AI product, decide what needs AI, and test the riskiest assumption. Start with Instant for a one-page recommendation or build a project blueprint with evidence, cost estimates, evaluations and drift reviews.",
+  "author": {
+    "name": "Jinendra2001"
+  },
+  "license": "MIT"
+}

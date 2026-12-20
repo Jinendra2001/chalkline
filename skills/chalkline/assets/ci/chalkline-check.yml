@@ -1,0 +1,59 @@
+# Copy to .github/workflows/chalkline-check.yml in a PROJECT repo that holds a Chalkline blueprint in docs/.
+# The scripts must be in tools/chalkline/ (`python tools/install.py --wire <project>` in the Chalkline repo does both).
+name: chalkline-check
+
+on:
+  pull_request:
+    paths: ["docs/**", "evals/**", "tools/chalkline/**"]
+  push:
+    branches: [main]
+    paths: ["docs/**", "evals/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so every evidence entry can be compared with the base branch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Evidence log seals are intact
+        run: |
+          if [ -e docs/15-evidence-and-validation-log.md ] || [ -d docs/15-evidence-and-validation-log ]; then
+            python tools/chalkline/evidence_log.py --docs docs verify
+          else
+            echo "No evidence log yet."
+          fi
+      - name: Index is current and evidence entries match the base branch
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then BASE="origin/$BASE_REF"; else BASE="$BEFORE"; fi
+          HAVE_BASE=no
+          if git rev-parse --verify --quiet "$BASE^{commit}" >/dev/null; then HAVE_BASE=yes; fi
+          if [ -f docs/.blueprint/manifest.json ]; then
+            if [ "$HAVE_BASE" = yes ]; then
+              python tools/chalkline/blueprint_index.py --docs docs check --base "$BASE"
+            else
+              python tools/chalkline/blueprint_index.py --docs docs check
+            fi
+          elif [ "$HAVE_BASE" = yes ]; then
+            echo "No index yet (Quick or Spark tier): comparing evidence entries with $BASE only."
+            python tools/chalkline/blueprint_index.py --docs docs check --base "$BASE" --evidence-only
+          else
+            echo "No index and no base revision yet; nothing to compare."
+          fi
+      # Optional gates. Turn them on when the project is ready for them.
+      # - name: Eval sets meet the quality floor (20+ cases per AI behaviour)
+      #   run: python tools/chalkline/eval_kit.py check
+      # - name: Code still matches the blueprint (unknown IDs, stale decisions, secrets)
+      #   run: python tools/chalkline/drift_check.py --docs docs --code . --fail-on unknown,stale,secrets
+      # - name: Summaries reviewed after every change
+      #   run: python tools/chalkline/blueprint_index.py --docs docs check --strict

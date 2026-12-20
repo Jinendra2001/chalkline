@@ -1,0 +1,23 @@
+{
+  "name": "chalkline",
+  "description": "Chalkline: plan AI products before you build them.",
+  "owner": {
+    "name": "Jinendra2001"
+  },
+  "plugins": [
+    {
+      "name": "chalkline",
+      "source": "./",
+      "description": "Plan an AI product, decide what needs AI, and test the riskiest assumption. Start with Instant for a one-page recommendation or build a project blueprint with evidence, cost estimates, evaluations and drift reviews.",
+      "category": "productivity",
+      "tags": [
+        "planning",
+        "prd",
+        "architecture",
+        "security",
+        "evals",
+        "compliance"
+      ]
+    }
+  ]
+}

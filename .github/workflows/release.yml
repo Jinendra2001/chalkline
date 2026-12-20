@@ -1,0 +1,36 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check tag matches VERSION
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="$(cat VERSION)"
+          if [ "v${VERSION}" != "${TAG}" ]; then
+            echo "Tag ${TAG} does not match VERSION v${VERSION}" >&2
+            exit 1
+          fi
+      - name: Validate (release mode, no placeholders left)
+        run: python tools/validate_skill.py --release
+      - name: Build
+        run: python tools/build.py
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" dist/*.zip dist/*.skill --title "Chalkline $TAG" --generate-notes

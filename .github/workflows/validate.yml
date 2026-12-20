@@ -1,0 +1,45 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Oldest supported Python (macOS still ships 3.9). setup-python has no 3.9 build
+          # for Ubuntu 26.04, the current ubuntu-latest, so this job is pinned to 24.04.
+          - python-version: "3.9"
+            os: ubuntu-24.04
+          # Newest Python on the newest runner.
+          - python-version: "3.x"
+            os: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Validate skill, plugin, repo and run the test suite
+        run: python tools/validate_skill.py
+      - name: Build release package (smoke test)
+        run: python tools/build.py
+
+  plugin-manifest:
+    # Advisory: Claude Code's own manifest validator. Does not block merges.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "lts/*"
+      - run: npm install -g @anthropic-ai/claude-code
+      - run: claude plugin validate .

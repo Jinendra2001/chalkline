@@ -1,0 +1,41 @@
+name: Skill behaviour (a question, decision or document was wrong)
+description: Chalkline asked a poor question, made a weak decision, missed a risk, or wrote a misleading document.
+labels: ["behaviour"]
+body:
+  - type: markdown
+    attributes:
+      value: "These reports improve the skill most. Redact anything confidential before pasting an excerpt."
+  - type: input
+    id: version
+    attributes:
+      label: Chalkline version and surface
+      placeholder: "2.0.0, Claude Code plugin"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Planning depth
+      options: ["Instant", "Quick", "Spark", "Standard", "Enterprise", "Sutradhar", "not sure"]
+  - type: dropdown
+    id: collaboration
+    attributes:
+      label: Collaboration mode
+      options: ["vibe", "pm", "dev", "fde", "not sure"]
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked (redacted)
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What Chalkline did, and what you expected instead
+    validations:
+      required: true
+  - type: input
+    id: scenario
+    attributes:
+      label: Matching scenario in tests/scenarios.md, if any
+      placeholder: "S11"

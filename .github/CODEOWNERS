@@ -1,0 +1,7 @@
+# Skill instructions and scripts change how Claude behaves for every user: they get owner review.
+# `python tools/prepare_release.py --owner <you>` fills in the placeholder. With a team, give
+# scripts/ and the team library a second reviewer, for example @your-org/security.
+*                                    @Jinendra2001
+/skills/**/scripts/                  @Jinendra2001
+/skills/**/references/team-library/  @Jinendra2001
+/.github/                            @Jinendra2001

@@ -1,0 +1,26 @@
+{
+  "name": "chalkline",
+  "displayName": "Chalkline",
+  "version": "2.1.0",
+  "description": "Plan an AI product, decide what needs AI, and test the riskiest assumption. Start with Instant for a one-page recommendation or build a project blueprint with evidence, cost estimates, evaluations and drift reviews.",
+  "author": {
+    "name": "Jinendra2001"
+  },
+  "homepage": "https://github.com/Jinendra2001/chalkline",
+  "repository": "https://github.com/Jinendra2001/chalkline",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "prd",
+    "system-design",
+    "ai-product",
+    "llm",
+    "rag",
+    "agents",
+    "threat-model",
+    "evals",
+    "compliance"
+  ],
+  "icon": "./skills/chalkline/assets/chalkline.png",
+  "commands": "./claude-commands/"
+}
